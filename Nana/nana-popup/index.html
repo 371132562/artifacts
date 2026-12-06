@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>萝娜 Nana · 3×3 立体书纸艺世界（一镜到底）</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="preview-ui">
+  <div class="ui-row">
+    <button class="ui-btn" id="btn-play">暂停</button>
+    <button class="ui-btn" id="btn-restart">重播</button>
+    <button class="ui-btn" id="btn-music">八音盒：点击开启</button>
+    <input id="scrub" type="range" min="0" max="51" step="0.05" value="0">
+    <span id="time-label">00.0s / 51.0s</span>
+    <button class="ui-btn" id="btn-collapse">收起</button>
+  </div>
+  <div class="ui-body">
+    <div class="ui-row">
+      <div class="tile-jumps" id="tile-jumps"></div>
+      <span id="scene-tag">① 萝娜火辣辣 · 蜀韵初登场</span>
+      <span id="audio-tip">按 H 隐藏控制条 · 录屏参数 ?capture&amp;size=1920x1080</span>
+    </div>
+  </div>
+</div>
+
+<!-- 原生模块化拆分：采用经典 script 按依赖顺序加载，无需本地服务器，双击 index.html 即可离线打开 -->
+<script src="./vendor/three.min.js"></script>
+<script src="./vendor/papercraft.min.js"></script>
+<script src="./js/config.js"></script>
+<script src="./js/music-box.js"></script>
+<script src="./js/origami-geo.js"></script>
+<script src="./js/nana-head.js"></script>
+<script src="./js/nana-outfits.js"></script>
+<script src="./js/nana-fx.js"></script>
+<script src="./js/nana-doll.js"></script>
+<script src="./js/nana-car.js"></script>
+<script src="./js/tile-common.js"></script>
+<script src="./js/tiles-stage-kpi.js"></script>
+<script src="./js/tiles-office.js"></script>
+<script src="./js/tiles-life.js"></script>
+<script src="./js/tiles-maid-drive.js"></script>
+<script src="./js/tiles-live.js"></script>
+<script src="./js/tiles.js"></script>
+<script src="./js/timeline.js"></script>
+<script src="./js/preview-ui.js"></script>
+<script src="./js/scene.js"></script>
+</body>
+</html>
