@@ -1,5 +1,10 @@
 # AGENTS.md
 
+## 通用规范
+
+- **语言**：始终使用中文沟通。
+- **Git 提交**：遵循 Conventional Commits 规范，且提交说明使用中文编写（如 `feat(scope): 中文描述`）。
+
 ## Available Skills
 
 按任务需求按需加载对应 Skill（使用前先阅读其 `SKILL.md`）：
